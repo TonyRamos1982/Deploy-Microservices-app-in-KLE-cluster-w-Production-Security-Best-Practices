@@ -49,7 +49,7 @@ Kubernetes Engine (GKE). It’s **easy to deploy with little to no configuration
 | **3** | We need to know the images needed and also the ENV variables | Provided by Dev Team |
 | **4** | Do they need any 3rd party services or databases? | Redis |
 | **5** | Which microservice needs to be accessible from the internet? | Frontend Service |
-| **6** | The microservice app will deployed in one namespace | default namespace or we can create one |
+| **6** | The microservice app will deployed in one namespace | create "microservices" namespace |
 
 - First we need to created the deployment configuration files for each of the microservices.
 - Second we need to created the corresponding service configuration files for each deployment.
@@ -66,3 +66,14 @@ Kubernetes Engine (GKE). It’s **easy to deploy with little to no configuration
 <img width="1474" height="833" alt="image" src="https://github.com/user-attachments/assets/b78c7424-ba3d-4673-a133-eb12595675a3" />
 
 NOTE: the front end microservice will not have a internal clusterIP service configuration but rather a load balancer since it will be exposed to the internet. 
+
+Now we can create our cluster in Linode LKE : we can created a three node cluster.
+<img width="1324" height="769" alt="image" src="https://github.com/user-attachments/assets/b8a62ef5-b364-44d6-8253-18a55791bf31" />
+- Once your cluster is up, download and kubeconfig.yaml file and add it to add to your local machine. this will be the pointer so you can access your LKE linode cluster from your local machine.
+- Make sure to change the permissions to the current user only then EXPORT the kubeconfig.yaml file to set the connection to your cluster for the current terminal session. 
+  <img width="955" height="51" alt="image" src="https://github.com/user-attachments/assets/cc336106-d6fe-45c6-831a-2d7babca088c" />
+- check the nodes in your cluster from your local machine
+  <img width="743" height="82" alt="image" src="https://github.com/user-attachments/assets/a7f69005-a1b9-4f09-9445-2f66964844d8" />
+
+
+
