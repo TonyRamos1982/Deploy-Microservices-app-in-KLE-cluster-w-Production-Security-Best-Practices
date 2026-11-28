@@ -84,13 +84,17 @@ $ kubectl create namespace microservices
 $ kubectl apply -f config.yaml -n microservices
 $ kubectl get svc -n microservices
 ```
-<img width="637" height="389" alt="image" src="https://github.com/user-attachments/assets/ccd96e71-5ce1-4dae-ad76-308d1f4c98d4" />
-
-Check the deployments and services
 
 <img width="703" height="405" alt="image" src="https://github.com/user-attachments/assets/af77c919-30c0-4b81-9df3-a4e3adff52f1" />
 
+Check the components and services created in the cluster. 
+
 <img width="753" height="227" alt="image" src="https://github.com/user-attachments/assets/8739b1ed-18a2-4531-8cea-b4909cafc9a6" />
+
+Now we can access our Online Microservices Store via our load balancer ip using port: 80 
+
+<img width="753" height="379" alt="image" src="https://github.com/user-attachments/assets/dcce1de7-2b69-41d4-979e-8ec3a9de9c08" />
+
 
 
 
