@@ -31,9 +31,7 @@ Kubernetes Engine (GKE). It’s **easy to deploy with little to no configuration
 
 | Home Page                                                                                                         | Checkout Screen                                                                                                    |
 | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| [![Screenshot of store homepage](<img width="3216" height="2448" alt="image" src="https://github.com/user-attachments/assets/63b6c656-cb7a-4629-8c72-0a377086415d" />
-| [![Screenshot of checkout screen](<img width="3216" height="2448" alt="image" src="https://github.com/user-attachments/assets/6045768d-5265-4414-b8b2-e625e2d24968" />
-) |
+| [![Screenshot of store homepage](<img width="3216" height="2448" alt="image" src="https://github.com/user-attachments/assets/63b6c656-cb7a-4629-8c72-0a377086415d") /> | [![Screenshot of checkout screen](<img width="3216" height="2448" alt="image" src="https://github.com/user-attachments/assets/6045768d-5265-4414-b8b2-e625e2d24968" />) |
 
 - Before we start building our cluster we need to understand we are the required components and services for our cluster.
 
