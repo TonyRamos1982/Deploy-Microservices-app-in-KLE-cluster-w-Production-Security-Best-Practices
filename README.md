@@ -44,8 +44,11 @@ Kubernetes Engine (GKE). It’s **easy to deploy with little to no configuration
 | **3** | We need to know the images needed and also the ENV variables | Provided by Dev Team |
 | **4** | Do they need any 3rd party services or databases? | Redis |
 | **5** | Which microservice needs to be accessible from the internet? | Frontend Service |
+| **6** | The microservice app will deployed in one namespace | default namespace or we can create one |
 
-- First we need to created config.yaml file to define the deployments for each microservice in the app, with its corresponding service. We also need to configure a Redis volume to keep track of the items in our Cart microservice.
+- First we need to created the deployment configuration files for each of the microservices.
+- Second we need to created the corresponding service configuration files for each deployment.
+- Third we can create our script and define our deployments and services in one single config.yaml file. 
   
 <img width="1056" height="831" alt="image" src="https://github.com/user-attachments/assets/235ac333-1ed1-4816-a233-c6ff6c853be4" />
 
