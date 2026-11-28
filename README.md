@@ -64,3 +64,5 @@ Kubernetes Engine (GKE). It’s **easy to deploy with little to no configuration
 - For the Redis microservice we need provide a "emptyDir" Volume to persist information in memory temporarily. 
 
 <img width="1474" height="833" alt="image" src="https://github.com/user-attachments/assets/b78c7424-ba3d-4673-a133-eb12595675a3" />
+
+NOTE: the front end microservice will not have a internal clusterIP service configuration but rather a load balancer since it will be exposed to the internet. 
