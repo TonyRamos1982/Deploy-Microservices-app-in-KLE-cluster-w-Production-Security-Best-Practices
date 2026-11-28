@@ -12,7 +12,7 @@ Deployed microservices app to Linode managed kubernetes cluster
 ## Overview of the Boutique Microservices Application
 
 <p align="center">
-<img src="https://github.com/techworld-with-nana/microservices-demo/blob/main/src/frontend/static/icons/Hipster_HeroLogoMaroon.svg" />
+<img width="1474" height="833" alt="image" src="https://github.com/techworld-with-nana/microservices-demo/blob/main/src/frontend/static/icons/Hipster_HeroLogoMaroon.svg" />
 </p>
 
 ![Continuous Integration](https://github.com/GoogleCloudPlatform/microservices-demo/workflows/Continuous%20Integration%20-%20Main/Release/badge.svg)
