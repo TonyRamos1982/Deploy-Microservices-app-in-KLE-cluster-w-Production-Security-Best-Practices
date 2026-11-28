@@ -2,6 +2,8 @@
 Create K8s manifests using helm for Deployments and Services for all microservices of an online shop application Deploy microservices to Linode’s managed Kubernetes cluster\
 Deployed microservices app to Linode managed kubernetes cluster
 
+Original Github Link of Demo Project by Google
+(https://github.com/googlecloudplatform/microservices-demo)
 
 ## Technologies Used:
 - Kubernetes
@@ -55,5 +57,10 @@ Kubernetes Engine (GKE). It’s **easy to deploy with little to no configuration
   
 <img width="1056" height="831" alt="image" src="https://github.com/user-attachments/assets/235ac333-1ed1-4816-a233-c6ff6c853be4" />
 
+- We create the deployment configuration for each microservice, specifying the pod name, linking the corresponding image. In this case the images for each microservices are being pull from the Google Container Registry.
+- The ENV names for the microservices are specify in the application code. Make Note it has to be the exactly as described. 
+- We need to specify each container port and its service port as well ENV variables to be able to connect to the corresponding microservice.
+- The image for the redis microservices will be pulled from the Docker Hub Registry.
+- For the Redis microservice we need provide a "emptyDir" Volume to persist information in memory temporarily. 
 
 <img width="1474" height="833" alt="image" src="https://github.com/user-attachments/assets/b78c7424-ba3d-4673-a133-eb12595675a3" />
