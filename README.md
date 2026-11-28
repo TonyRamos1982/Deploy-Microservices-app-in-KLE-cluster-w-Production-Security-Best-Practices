@@ -58,8 +58,8 @@ Kubernetes Engine (GKE). It’s **easy to deploy with little to no configuration
 <img width="1056" height="831" alt="image" src="https://github.com/user-attachments/assets/235ac333-1ed1-4816-a233-c6ff6c853be4" />
 
 - We create the deployment configuration for each microservice, specifying the pod name, linking the corresponding image. In this case the images for each microservices are being pull from the Google Container Registry.
-- The ENV names for the microservices are specify in the application code. Make Note it has to be the exactly as described. 
-- We need to specify each container port and its service port as well ENV variables to be able to connect to the corresponding microservice.
+- The ENV names for the microservices are specify in the application code. Make Note it has to be the exactly as described.
+- We need to specify each container port and its service port as well ENV NAME variables to be able to connect to the corresponding microservice.
 - The image for the redis microservices will be pulled from the Docker Hub Registry.
 - For the Redis microservice we need provide a "emptyDir" Volume to persist information in memory temporarily. 
 
