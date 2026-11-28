@@ -33,6 +33,17 @@ Kubernetes Engine (GKE). It’s **easy to deploy with little to no configuration
 | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
 | [![Screenshot of store homepage](/docs/img/online-boutique-frontend-1.png)](/docs/img/online-boutique-frontend-1.png) | [![Screenshot of checkout screen](/docs/img/online-boutique-frontend-2.png)](/docs/img/online-boutique-frontend-2.png) |
 
-
-
+- First we need to created config.yaml file to define the deployments for each microservice in the app, with its corresponding service. We also need to configure a Redis volume to keep track of the items in our Cart microservice. 
+- As devops engineers we don't necessarily need to know what the specific code means, but we do need certain information to be able to construct our cluster:
+1 - what microservices are we deploying
+2 - how are they connected?
+3 - do they need any 3rd party services or databases?
+4 - which microservice needs to be accessible from the internet? 
+  
+| # | Question | Details |
+| :--- | :--- | :--- |
+| **1** | What microservices are we deploying? | |
+| **2** | How are they connected? | |
+| **3** | Do they need any 3rd party services or databases? | |
+| **4** | Which microservice needs to be accessible from the internet? | |
 <img width="1474" height="833" alt="image" src="https://github.com/user-attachments/assets/b78c7424-ba3d-4673-a133-eb12595675a3" />
