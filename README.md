@@ -75,5 +75,25 @@ Now we can create our cluster in Linode LKE : we can created a three node cluste
 - check the nodes in your cluster from your local machine
   <img width="743" height="82" alt="image" src="https://github.com/user-attachments/assets/a7f69005-a1b9-4f09-9445-2f66964844d8" />
 
+Create a microservices namespace for your deployment
+Now run the kubectl apply -f config.yaml script to send the instructions to the LKE control plane for it to construct your cluster components:
+
+```bash
+$ export KUBECONFIG=kubeconfig.yaml
+$ kubectl create namespace microservices
+$ kubectl apply -f config.yaml -n microservices
+$ kubectl get svc -n microservices
+```
+<img width="637" height="389" alt="image" src="https://github.com/user-attachments/assets/ccd96e71-5ce1-4dae-ad76-308d1f4c98d4" />
+
+Check the deployments and services
+
+<img width="703" height="405" alt="image" src="https://github.com/user-attachments/assets/af77c919-30c0-4b81-9df3-a4e3adff52f1" />
+
+<img width="753" height="227" alt="image" src="https://github.com/user-attachments/assets/8739b1ed-18a2-4531-8cea-b4909cafc9a6" />
+
+
+
+
 
 
