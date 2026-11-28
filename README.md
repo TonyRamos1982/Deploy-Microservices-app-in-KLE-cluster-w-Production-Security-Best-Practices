@@ -91,7 +91,7 @@ Check the components and services created in the cluster.
 
 <img width="753" height="227" alt="image" src="https://github.com/user-attachments/assets/8739b1ed-18a2-4531-8cea-b4909cafc9a6" />
 
-Now we can access our Online Microservices Store via our load balancer ip using port: 80 
+Now we can access our Online Microservices Store via our load balancer external ip using port: 80 
 
 <img width="753" height="379" alt="image" src="https://github.com/user-attachments/assets/dcce1de7-2b69-41d4-979e-8ec3a9de9c08" />
 
